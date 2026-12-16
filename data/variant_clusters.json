@@ -1,0 +1,561 @@
+[
+  {
+    "phonetic_key": "nala",
+    "canonical": "nalla",
+    "canonical_freq": 70,
+    "variants": [
+      "nalaa",
+      "nallaa",
+      "nnalla",
+      "nala",
+      "nnallaa"
+    ],
+    "total_freq": 372
+  },
+  {
+    "phonetic_key": "sema",
+    "canonical": "semma",
+    "canonical_freq": 131,
+    "variants": [
+      "semmaa",
+      "shemma",
+      "sema",
+      "shemmaa",
+      "semaa"
+    ],
+    "total_freq": 356
+  },
+  {
+    "phonetic_key": "rompa",
+    "canonical": "romba",
+    "canonical_freq": 54,
+    "variants": [
+      "rombaa",
+      "rompa",
+      "rombha",
+      "rombhaa",
+      "rompaa"
+    ],
+    "total_freq": 288
+  },
+  {
+    "phonetic_key": "lewel",
+    "canonical": "level",
+    "canonical_freq": 260,
+    "variants": [
+      "levell"
+    ],
+    "total_freq": 270
+  },
+  {
+    "phonetic_key": "iruku",
+    "canonical": "irukku",
+    "canonical_freq": 75,
+    "variants": [
+      "irukkuu",
+      "iruku",
+      "irukuu"
+    ],
+    "total_freq": 265
+  },
+  {
+    "phonetic_key": "alp",
+    "canonical": "half",
+    "canonical_freq": 208,
+    "variants": [
+      "halff"
+    ],
+    "total_freq": 217
+  },
+  {
+    "phonetic_key": "patam",
+    "canonical": "padam",
+    "canonical_freq": 27,
+    "variants": [
+      "patam",
+      "badam",
+      "padamm",
+      "paadam",
+      "badamm",
+      "patamm",
+      "paadamm"
+    ],
+    "total_freq": 168
+  },
+  {
+    "phonetic_key": "wantu",
+    "canonical": "vandhu",
+    "canonical_freq": 39,
+    "variants": [
+      "vandu",
+      "vanthuu",
+      "vanthu"
+    ],
+    "total_freq": 160
+  },
+  {
+    "phonetic_key": "pil",
+    "canonical": "feel",
+    "canonical_freq": 148,
+    "variants": [
+      "feell"
+    ],
+    "total_freq": 157
+  },
+  {
+    "phonetic_key": "kusepumps",
+    "canonical": "goosebumps",
+    "canonical_freq": 136,
+    "variants": [
+      "goosebumpss"
+    ],
+    "total_freq": 146
+  },
+  {
+    "phonetic_key": "tirektion",
+    "canonical": "direction",
+    "canonical_freq": 138,
+    "variants": [
+      "directionn"
+    ],
+    "total_freq": 143
+  },
+  {
+    "phonetic_key": "parten",
+    "canonical": "paarthen",
+    "canonical_freq": 72,
+    "variants": [
+      "parthen",
+      "paarthenn",
+      "parthenn"
+    ],
+    "total_freq": 135
+  },
+  {
+    "phonetic_key": "patu",
+    "canonical": "paatu",
+    "canonical_freq": 22,
+    "variants": [
+      "patu",
+      "paadu",
+      "paattu",
+      "pattu",
+      "pattuu",
+      "patuu"
+    ],
+    "total_freq": 127
+  },
+  {
+    "phonetic_key": "moka",
+    "canonical": "mokka",
+    "canonical_freq": 35,
+    "variants": [
+      "mokkaa",
+      "moka"
+    ],
+    "total_freq": 125
+  },
+  {
+    "phonetic_key": "sow",
+    "canonical": "show",
+    "canonical_freq": 119,
+    "variants": [
+      "showw"
+    ],
+    "total_freq": 123
+  },
+  {
+    "phonetic_key": "pkm",
+    "canonical": "bgm",
+    "canonical_freq": 62,
+    "variants": [
+      "bgmm"
+    ],
+    "total_freq": 121
+  },
+  {
+    "phonetic_key": "next",
+    "canonical": "next",
+    "canonical_freq": 116,
+    "variants": [
+      "nextt"
+    ],
+    "total_freq": 120
+  },
+  {
+    "phonetic_key": "waste",
+    "canonical": "waste",
+    "canonical_freq": 27,
+    "variants": [
+      "vaste",
+      "waaste"
+    ],
+    "total_freq": 117
+  },
+  {
+    "phonetic_key": "alakua",
+    "canonical": "azhaguah",
+    "canonical_freq": 43,
+    "variants": [
+      "aalaguah",
+      "alaguah",
+      "azhaguahh"
+    ],
+    "total_freq": 116
+  },
+  {
+    "phonetic_key": "super",
+    "canonical": "super",
+    "canonical_freq": 24,
+    "variants": [
+      "zuper",
+      "sooper",
+      "supper",
+      "superr",
+      "zuperr"
+    ],
+    "total_freq": 116
+  },
+  {
+    "phonetic_key": "wantutusu",
+    "canonical": "vanduduchu",
+    "canonical_freq": 43,
+    "variants": [
+      "vandhuduchu",
+      "vanthuduchu",
+      "vandhuduchuu"
+    ],
+    "total_freq": 113
+  },
+  {
+    "phonetic_key": "paten",
+    "canonical": "paathen",
+    "canonical_freq": 59,
+    "variants": [
+      "pathen",
+      "paathenn"
+    ],
+    "total_freq": 110
+  },
+  {
+    "phonetic_key": "pirst",
+    "canonical": "first",
+    "canonical_freq": 106,
+    "variants": [
+      "firstt"
+    ],
+    "total_freq": 110
+  },
+  {
+    "phonetic_key": "klimax",
+    "canonical": "climax",
+    "canonical_freq": 100,
+    "variants": [
+      "climaxx"
+    ],
+    "total_freq": 109
+  },
+  {
+    "phonetic_key": "kate",
+    "canonical": "kadhai",
+    "canonical_freq": 32,
+    "variants": [
+      "kathai",
+      "kathaii",
+      "kadhaii",
+      "kadai",
+      "kadaii"
+    ],
+    "total_freq": 108
+  },
+  {
+    "phonetic_key": "sekont",
+    "canonical": "second",
+    "canonical_freq": 101,
+    "variants": [
+      "secondd"
+    ],
+    "total_freq": 107
+  },
+  {
+    "phonetic_key": "wisuals",
+    "canonical": "visuals",
+    "canonical_freq": 99,
+    "variants": [
+      "visualss"
+    ],
+    "total_freq": 102
+  },
+  {
+    "phonetic_key": "eruku",
+    "canonical": "erukku",
+    "canonical_freq": 89,
+    "variants": [
+      "erukkuu"
+    ],
+    "total_freq": 94
+  },
+  {
+    "phonetic_key": "kema",
+    "canonical": "cemma",
+    "canonical_freq": 85,
+    "variants": [
+      "cemmaa"
+    ],
+    "total_freq": 90
+  },
+  {
+    "phonetic_key": "kastam",
+    "canonical": "kastam",
+    "canonical_freq": 33,
+    "variants": [
+      "kasttam",
+      "kashtam",
+      "kasttamm",
+      "kastamm"
+    ],
+    "total_freq": 88
+  },
+  {
+    "phonetic_key": "pur",
+    "canonical": "poor",
+    "canonical_freq": 84,
+    "variants": [
+      "poorr"
+    ],
+    "total_freq": 88
+  },
+  {
+    "phonetic_key": "parka",
+    "canonical": "paarkka",
+    "canonical_freq": 38,
+    "variants": [
+      "paarka",
+      "paarkaa"
+    ],
+    "total_freq": 73
+  },
+  {
+    "phonetic_key": "ila",
+    "canonical": "illa",
+    "canonical_freq": 38,
+    "variants": [
+      "ila",
+      "illaa"
+    ],
+    "total_freq": 70
+  },
+  {
+    "phonetic_key": "worst",
+    "canonical": "worst",
+    "canonical_freq": 67,
+    "variants": [
+      "worstt"
+    ],
+    "total_freq": 69
+  },
+  {
+    "phonetic_key": "pati",
+    "canonical": "pathi",
+    "canonical_freq": 66,
+    "variants": [
+      "pathii"
+    ],
+    "total_freq": 68
+  },
+  {
+    "phonetic_key": "paka",
+    "canonical": "paaka",
+    "canonical_freq": 31,
+    "variants": [
+      "paka",
+      "pakaa",
+      "paakaa"
+    ],
+    "total_freq": 62
+  },
+  {
+    "phonetic_key": "solra",
+    "canonical": "solra",
+    "canonical_freq": 24,
+    "variants": [
+      "solraa",
+      "sollra"
+    ],
+    "total_freq": 60
+  },
+  {
+    "phonetic_key": "nikt",
+    "canonical": "night",
+    "canonical_freq": 59,
+    "variants": [
+      "nightt"
+    ],
+    "total_freq": 60
+  },
+  {
+    "phonetic_key": "ile",
+    "canonical": "ille",
+    "canonical_freq": 32,
+    "variants": [
+      "illai",
+      "illaee"
+    ],
+    "total_freq": 55
+  },
+  {
+    "phonetic_key": "ptps",
+    "canonical": "fdfs",
+    "canonical_freq": 53,
+    "variants": [
+      "fdfss"
+    ],
+    "total_freq": 55
+  },
+  {
+    "phonetic_key": "west",
+    "canonical": "west",
+    "canonical_freq": 42,
+    "variants": [
+      "westt"
+    ],
+    "total_freq": 46
+  },
+  {
+    "phonetic_key": "prients",
+    "canonical": "friends",
+    "canonical_freq": 38,
+    "variants": [
+      "friendss"
+    ],
+    "total_freq": 40
+  },
+  {
+    "phonetic_key": "kuta",
+    "canonical": "kooda",
+    "canonical_freq": 38,
+    "variants": [
+      "koodaa"
+    ],
+    "total_freq": 40
+  },
+  {
+    "phonetic_key": "owewer",
+    "canonical": "however",
+    "canonical_freq": 36,
+    "variants": [
+      "howeverr"
+    ],
+    "total_freq": 37
+  },
+  {
+    "phonetic_key": "patukalam",
+    "canonical": "pathukalam",
+    "canonical_freq": 27,
+    "variants": [
+      "pathukalamm"
+    ],
+    "total_freq": 31
+  },
+  {
+    "phonetic_key": "asakua",
+    "canonical": "azaguah",
+    "canonical_freq": 27,
+    "variants": [
+      "azaguahh"
+    ],
+    "total_freq": 28
+  },
+  {
+    "phonetic_key": "ilawe",
+    "canonical": "illave",
+    "canonical_freq": 14,
+    "variants": [
+      "ilave"
+    ],
+    "total_freq": 27
+  },
+  {
+    "phonetic_key": "ena",
+    "canonical": "enna",
+    "canonical_freq": 12,
+    "variants": [
+      "ena",
+      "ennaa"
+    ],
+    "total_freq": 24
+  },
+  {
+    "phonetic_key": "tiyetar",
+    "canonical": "tiyetar",
+    "canonical_freq": 21,
+    "variants": [
+      "tiyetarr"
+    ],
+    "total_freq": 23
+  },
+  {
+    "phonetic_key": "irukua",
+    "canonical": "irukkuah",
+    "canonical_freq": 9,
+    "variants": [
+      "irukkuuah",
+      "irukuah"
+    ],
+    "total_freq": 23
+  },
+  {
+    "phonetic_key": "ilewe",
+    "canonical": "illeve",
+    "canonical_freq": 12,
+    "variants": [
+      "illaive"
+    ],
+    "total_freq": 22
+  },
+  {
+    "phonetic_key": "supar",
+    "canonical": "supar",
+    "canonical_freq": 20,
+    "variants": [
+      "suparr"
+    ],
+    "total_freq": 21
+  },
+  {
+    "phonetic_key": "teater",
+    "canonical": "theater",
+    "canonical_freq": 19,
+    "variants": [
+      "theaterr"
+    ],
+    "total_freq": 20
+  },
+  {
+    "phonetic_key": "teatr",
+    "canonical": "theatr",
+    "canonical_freq": 16,
+    "variants": [
+      "theatrr"
+    ],
+    "total_freq": 18
+  },
+  {
+    "phonetic_key": "parawala",
+    "canonical": "paravala",
+    "canonical_freq": 17,
+    "variants": [
+      "paravalaa"
+    ],
+    "total_freq": 18
+  },
+  {
+    "phonetic_key": "ilawi",
+    "canonical": "illavee",
+    "canonical_freq": 2,
+    "variants": [
+      "ilavee"
+    ],
+    "total_freq": 3
+  }
+]

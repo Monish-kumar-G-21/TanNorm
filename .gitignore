@@ -1,0 +1,27 @@
+# Environment, local credentials and Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+# Keep downloaded corpora private. Only the generated demo data may be checked in.
+/data/*.csv
+!/data/sample_tamil_english.csv
+/data/*.tsv
+/data/*.txt
+/data/private/
+# Model checkpoints, experiment caches and temporary outputs
+runs/
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.log
+.DS_Store
+Thumbs.db
