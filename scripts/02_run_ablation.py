@@ -67,7 +67,7 @@ def make_model(name, seed):
     if name == "svm":
         return LinearSVC(C=0.5, class_weight="balanced", random_state=seed, max_iter=4000)
     return LogisticRegression(C=4.0, class_weight="balanced", max_iter=2000,
-                              random_state=seed, n_jobs=-1)
+                              random_state=seed)
 
 
 def intensity_matrix(texts):

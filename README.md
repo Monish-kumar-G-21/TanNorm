@@ -66,7 +66,7 @@ Additional experiment outputs: [ablation table](results/ablation_results.md), [p
 
 ## Run locally
 
-Use Python 3.12 and install the project dependencies.
+Use Python 3.12 and install the project dependencies. The core scientific package versions are pinned to the environment used to reproduce the reported experiments.
 
 ```bash
 python -m venv .venv
